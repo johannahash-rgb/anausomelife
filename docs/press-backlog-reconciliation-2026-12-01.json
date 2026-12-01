@@ -1,0 +1,38 @@
+{
+  "dateEastern": "2026-12-01",
+  "recordType": "append_only_verified_press_followup",
+  "sourceRecordsPreserved": true,
+  "original": {
+    "providerEmailId": "01a1b18f-5d09-7355-b86f-6132f99b101b",
+    "dateEastern": "2026-11-06",
+    "status": "delivered"
+  },
+  "followup": {
+    "organization": "Massachusetts Executive Office of Aging & Independence / Family Caregiver Support Program",
+    "recipient": "Molly.R.Evans@mass.gov",
+    "from": "hello@anausomelife.com",
+    "subject": "Re: A practical outing resource for your caregiver newsletter",
+    "storyUrl": "https://anausomelife.com/energy-is-an-access-resource.html",
+    "providerEmailId": "01a2324c-1ebb-7f29-8651-04c6dcc83582",
+    "providerMessageId": "<010001a2324c1fc4-be78a72a-2736-402a-a582-c395bdae042d-000000@email.amazonses.com>",
+    "idempotencyKey": "aal-age-energy-molly-single-followup-20261201-v1",
+    "createdUTC": "2026-12-01T15:49:39.251Z",
+    "status": "delivered",
+    "maxFollowups": 1,
+    "followupsUsed": 1,
+    "futureAction": "No further follow-up on this pitch; only respond to genuine inbound editorial interest subject to permissions."
+  },
+  "preflight": [
+    "Original receipt retrieved and independently verified; latest 59 provider sends show no other contact to this mailbox since November 6 and no December 1 sends before action.",
+    "Targeted searches of both Gmail accounts and later master log for organization and aliases found no human reply or previous follow-up. Suppression lookup returned explicit not found.",
+    "Original queue explicitly permits one follow-up after 14 calendar days and eight business days. Both thresholds elapsed. Official state program and newsletter contact corroborated; article verified in indexed public content; no assertion of current submission deadline.",
+    "October 27 decline register and Shaker delta consulted; all eight Shaker organizations already contacted. No photographs or private information attached."
+  ],
+  "counts": {
+    "newInitialPitches": 0,
+    "followups": 1,
+    "verifiedDelivered": 1
+  },
+  "editorialHold": "New editor request for original article on December 1 for December issue, or January issue if not ready. No reviewed manuscript or photo rights confirmed; no submission made.",
+  "limitations": "Exact October 27 master not found; later log-next.json and repository history used. No original source overwritten."
+}
