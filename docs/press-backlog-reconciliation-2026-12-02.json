@@ -1,0 +1,39 @@
+{
+  "dateEastern": "2026-12-02",
+  "recordType": "append_only_verified_press_followup",
+  "sourceRecordsPreserved": true,
+  "original": {
+    "providerEmailId": "01a1ac64-0466-7e2c-a6bf-ed8bf12ceaba",
+    "dateEastern": "2026-11-05",
+    "status": "delivered"
+  },
+  "followup": {
+    "organization": "Communication Matters / ISAAC UK",
+    "recipient": "admin@communicationmatters.org.uk",
+    "from": "hello@anausomelife.com",
+    "subject": "Re: For Friday Announcements: a practical AAC outing note",
+    "storyUrl": "https://anausomelife.com/aac-outing-note.html",
+    "providerEmailId": "01a2376e-c4e9-7dc4-862f-c67a3dddd71b",
+    "providerMessageId": "<010001a2376ec68d-92c66486-5f69-485a-8963-2a63ce7be31d-000000@email.amazonses.com>",
+    "idempotencyKey": "aal-communicationmatters-aac-single-followup-20261202-v1",
+    "createdUTC": "2026-12-02T15:45:36.275Z",
+    "status": "delivered",
+    "verification": "Original and follow-up get_email; follow-up initially sent, subsequent list_emails explicitly delivered. No retry.",
+    "maxFollowups": 1,
+    "followupsUsed": 1,
+    "futureAction": "No further unsolicited follow-up."
+  },
+  "preflight": [
+    "Both connected Gmail accounts checked for new replies and targeted recipient/organization history. No matching replies or previous follow-up found; later master log 622 sent entries, original 14-entry scheduled queue and 11-entry prepared queue examined.",
+    "Original provider receipt verified. Resend current-day checks returned zero prior sends, including no prior follow-up for this recipient. Suppression lookup returned not_found.",
+    "Current official Friday Announcements submission instructions allow email by Thursday at 5pm, under 200 words and no attachments. Article live; seasonal relevance confirmed. Both 14-calendar-day and 8-business-day thresholds elapsed.",
+    "Declines register read; Shaker repository and prior audits reviewed (all eight initial contacts already submitted). No duplicate courtesy acknowledgments, private child information, manuscript or photo sent."
+  ],
+  "counts": {
+    "newInitialPitches": 0,
+    "followups": 1,
+    "verifiedDelivered": 1
+  },
+  "inbound": "New editorial interest in a localized 2027 calendar story; no manuscript or commitment made. Brand inquiry about review timing held for owner confirmation.",
+  "limitations": "Exact original October 27 master not found; later log-next.json used. Original one-off task not surfaced in current task list; prior audited Shaker repository records used."
+}
