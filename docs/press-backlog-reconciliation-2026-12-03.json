@@ -1,0 +1,39 @@
+{
+  "dateEastern": "2026-12-03",
+  "recordType": "append_only_verified_press_followup",
+  "sourceRecordsPreserved": true,
+  "original": {
+    "providerEmailId": "01a1ac6c-28a5-7687-b90e-1ced1d4e9392",
+    "dateEastern": "2026-11-05",
+    "status": "delivered"
+  },
+  "followup": {
+    "organization": "Bath BID / Welcome to Bath",
+    "recipient": "alison.stubbs@bathbid.co.uk",
+    "from": "hello@anausomelife.com",
+    "subject": "Re: A Bath shop’s welcome, with an idea for other independents",
+    "storyUrl": "https://anausomelife.com/my-small-world-autism-friendly-welcome.html",
+    "providerEmailId": "01a23c9a-17d0-77d1-85b8-2dfb9f9bf0ad",
+    "providerMessageId": "<010001a23c9a18e7-dc8241ae-19f7-453a-ba33-5de02087f623-000000@email.amazonses.com>",
+    "idempotencyKey": "aal-bathbid-msw-single-followup-20261203-v1",
+    "createdUTC": "2026-12-03T15:51:01.447Z",
+    "status": "delivered",
+    "verification": "get_email independently returned delivered immediately after provider acceptance; no retry.",
+    "maxFollowups": 1,
+    "followupsUsed": 1,
+    "futureAction": "No further unsolicited follow-up."
+  },
+  "preflight": [
+    "Both campaign Gmail accounts checked for recent correspondence, sent mail and all-time organization/domain matches (including spam/trash); no Bath BID reply or previous follow-up found. Bath Life's separate editorial decline remains closed.",
+    "Later log-next.json (622 sent entries; 11 prepared) and original plan (14 queue entries) reconciled for recipient, organization and known holds. Prepared Bath BID record expressly allows one follow-up after both 14 days and eight business days; 28 calendar days elapsed. No matching prior follow-up in subsequent repository audits or provider recent list.",
+    "Resend domain verified, sending enabled; current day metrics and latest provider list showed zero prior sends, exact original receipt delivered, suppression not found. Official Bath BID team page confirms contact and role. Canonical public article opened through the publication library; relevant to seasonal shopping; no images, private information, licensing or promises offered.",
+    "Declines register read; October 28 cap-hold and November 3 Shaker completion commits checked. No repeat Shaker pitches or courtesy acknowledgments."
+  ],
+  "counts": {
+    "newInitialPitches": 0,
+    "followups": 1,
+    "verifiedDelivered": 1
+  },
+  "held": "BMC calendar follow-up held: original receipt lookup returned not found despite older master log indicating delivery. Unreviewed editorial submissions remain held. No new substantive editorial reply found in today's reviewed accounts.",
+  "limitations": "Exact October 27 master not found; later log-next.json used. Shaker task results represented by repository commits, not original runtime output. No new public standalone story confirmed."
+}
