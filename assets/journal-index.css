@@ -38,3 +38,14 @@ body.journal-index-page .journal-recent-link:focus-visible{outline:3px solid #95
  body.journal-index-page .journal-recent-copy h3{font-size:18pt}
  body.journal-index-page .journal-recent-read{display:none}
 }
+
+/* Winter journal note: live text, readable paragraphs, generous resource links. */
+body.journal-index-page #winter-edition{padding-block:32px;align-items:start}
+body.journal-index-page #winter-edition h2{margin:9px 0 16px;font:400 clamp(1.85rem,3.1vw,2.65rem)/1.15 Georgia,serif;color:#18343c}
+body.journal-index-page #winter-edition p+p{margin-top:13px}
+body.journal-index-page #winter-edition nav{min-width:0;border-left:1px solid #c8cec1;padding-left:24px}
+body.journal-index-page #winter-edition nav h3{margin:0 0 10px;font:400 1.35rem/1.25 Georgia,serif;color:#18343c}
+body.journal-index-page #winter-edition ul{list-style:none;margin:0;padding:0}
+body.journal-index-page #winter-edition li+li{border-top:1px solid #c8cec1}
+body.journal-index-page #winter-edition li a{display:flex;align-items:center;min-height:44px;padding:10px 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:3px;color:#244b3e}
+@media(max-width:680px){body.journal-index-page #winter-edition{gap:25px;padding-block:24px}body.journal-index-page #winter-edition nav{border-left:0;border-top:1px solid #c8cec1;padding:20px 0 0}}
